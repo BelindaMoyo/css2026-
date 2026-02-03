@@ -22,7 +22,9 @@ st.write(
     unsafe_allow_html=True
 )
 
-st.write(f"Interestes: Renewable and energy storage devices")
+st.write(f"Research interestes: Renewable and energy storage devices")
+
+
 
 
 # Display basic profile information
@@ -30,7 +32,8 @@ st.subheader("Overview")
 st.write(f"Motivated scientist with a passion for renewable (green) energy and electrochemical energy conversion devices.I aspire to inspire and mentor students while sharing my enthusiasm for scientific inquiry and discovery.")
 st.write(f"Motto: If it doesn’t breathe, it can be conquered!")
 
-
+st.subheader(f"Certifications")
+st.write(f"Certificated Natural Scientist, South African Council for Natural Scientific Professions, (SACNASP) Membership ID: 122805") 
 
 st.subheader("Skills")
 st.write("**Knowledge**") 
@@ -64,7 +67,6 @@ st.markdown("""
  #Add a section for publications
 st.subheader("📄Publications")
 
-      
 
 st.write(f"1. Electrochemical analysis of nanoporous carbons derived from activation of polypyrrole for stable supercapacitors")
 
@@ -87,10 +89,16 @@ with open("Publication_Dissertation.pdf", "rb") as f:
         mime="application/pdf"
 )       
 
-
+st.subheader(f"Hobbies")
+st.markdown("""
+1. Hiking
+2. Cycling
+3. Gardening
+3. Crocheting
+""")
 
 
 # Add a contact section
-st.header("Contact Information")
+st.subheader("Contact details")
 email = "belinda.moyo@ymail.com"
 st.write(f"For more information, you can contact me at {email}.")
